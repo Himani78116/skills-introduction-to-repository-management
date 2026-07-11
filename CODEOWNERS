@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @Himani78116
+/src/backend/database.py      @Himani78116
+/src/backend/routers/auth.py  @Himani78116
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @Himani78116
